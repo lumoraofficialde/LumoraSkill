@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState, type CSSProperties } from "react";
 
 import { type BlogPost, fallbackBlogPosts, fetchBlogPosts } from "../lib/blogPosts";
+import { isVideoMedia } from "../lib/media";
 import { siteHref } from "../lib/routing";
 
 type CategoryStyle = CSSProperties & {
@@ -22,7 +23,11 @@ function CategoryBadge({ post }: { post: BlogPost }) {
 function VideoFrame({ post, featured = false }: { post: BlogPost; featured?: boolean }) {
   return (
     <div className={featured ? "behind-lens-video behind-lens-video-featured" : "behind-lens-video"}>
-      <video aria-label={post.title} autoPlay loop muted playsInline preload="metadata" src={post.media_url} />
+      {isVideoMedia(post.media_url) ? (
+        <video aria-label={post.title} autoPlay loop muted playsInline preload="metadata" src={post.media_url} />
+      ) : (
+        <img alt={post.title} loading={featured ? "eager" : "lazy"} src={post.media_url} />
+      )}
       <span aria-hidden="true" className="behind-lens-overlay" />
       <span aria-hidden="true" className="behind-lens-plus">
         +

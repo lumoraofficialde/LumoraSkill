@@ -1,4 +1,5 @@
 import { featuresContent } from "../lib/content";
+import { isVideoMedia } from "../lib/media";
 import { siteHref } from "../lib/routing";
 
 export type FeaturesSectionProps = {
@@ -15,8 +16,12 @@ function LiquidButton({ children, href, tone = "dark" }: { children: string; hre
   );
 }
 
-function CardVideo({ label, src }: { label: string; src: string }) {
-  return <video aria-label={label} autoPlay className="absolute inset-0 h-full w-full object-cover" loop muted playsInline src={src} />;
+function CardMedia({ label, src }: { label: string; src: string }) {
+  if (isVideoMedia(src)) {
+    return <video aria-label={label} autoPlay className="absolute inset-0 h-full w-full object-cover" loop muted playsInline src={src} />;
+  }
+
+  return <img alt={label} className="absolute inset-0 h-full w-full object-cover" loading="lazy" src={src} />;
 }
 
 function MultilineText({ className, text }: { className: string; text: string }) {
@@ -54,7 +59,7 @@ export function FeaturesSection({ content = featuresContent }: FeaturesSectionPr
 
         <div className="grid grid-cols-1 gap-5 md:grid-cols-3 md:grid-rows-2">
           <article className="feature-card flex min-h-[28rem] flex-col p-7 md:row-span-2">
-            <CardVideo label={firstCard.videoLabel} src={firstCard.video} />
+            <CardMedia label={firstCard.videoLabel} src={firstCard.video} />
             <div className="relative flex justify-between text-sm text-white/60">
               <span>{firstCard.eyebrowLeft}</span>
               <span>{firstCard.eyebrowRight}</span>
@@ -70,7 +75,7 @@ export function FeaturesSection({ content = featuresContent }: FeaturesSectionPr
           </article>
 
           <article className="feature-card-dark flex min-h-[19rem] flex-col p-7 md:col-span-2">
-            <CardVideo label={secondCard.videoLabel} src={secondCard.video} />
+            <CardMedia label={secondCard.videoLabel} src={secondCard.video} />
             <div className="relative flex justify-between">
               <h3 className="text-xl font-medium text-white md:text-2xl">{secondCard.title}</h3>
               <span className="text-sm text-white/60">{secondCard.eyebrowRight}</span>
@@ -79,7 +84,7 @@ export function FeaturesSection({ content = featuresContent }: FeaturesSectionPr
           </article>
 
           <article className="feature-card flex min-h-[19rem] flex-col p-7">
-            <CardVideo label={thirdCard.videoLabel} src={thirdCard.video} />
+            <CardMedia label={thirdCard.videoLabel} src={thirdCard.video} />
             <div className="relative flex justify-between text-sm text-white/60">
               <span>{thirdCard.eyebrowLeft}</span>
               <span>{thirdCard.eyebrowRight}</span>
@@ -94,7 +99,7 @@ export function FeaturesSection({ content = featuresContent }: FeaturesSectionPr
           </article>
 
           <article className="feature-card flex min-h-[19rem] flex-col p-7">
-            <CardVideo label={fourthCard.videoLabel} src={fourthCard.video} />
+            <CardMedia label={fourthCard.videoLabel} src={fourthCard.video} />
             <div className="relative flex justify-between text-sm text-white/60">
               <span>{fourthCard.eyebrowLeft}</span>
               <span>{fourthCard.eyebrowRight}</span>

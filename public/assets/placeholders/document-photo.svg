@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1000" viewBox="0 0 1200 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Document photo placeholder</title>
+  <desc id="desc">A neutral service-card placeholder for documents, IDs, certificates, and proof images.</desc>
+  <rect width="1200" height="1000" fill="#edf0ee"/>
+  <rect x="230" y="120" width="740" height="760" rx="44" fill="#ffffff"/>
+  <rect x="300" y="210" width="250" height="310" rx="28" fill="#1e2428"/>
+  <circle cx="425" cy="322" r="70" fill="#d96f40"/>
+  <path d="M326 486c34-86 82-128 144-128s110 42 144 128v34H326v-34Z" fill="#f3d384"/>
+  <rect x="610" y="240" width="250" height="26" rx="13" fill="#1e2428"/>
+  <rect x="610" y="308" width="196" height="20" rx="10" fill="#8ea49a"/>
+  <rect x="610" y="360" width="286" height="20" rx="10" fill="#d8d5cf"/>
+  <rect x="300" y="610" width="600" height="24" rx="12" fill="#d8d5cf"/>
+  <rect x="300" y="672" width="470" height="24" rx="12" fill="#d8d5cf"/>
+  <rect x="300" y="734" width="330" height="24" rx="12" fill="#d8d5cf"/>
+</svg>

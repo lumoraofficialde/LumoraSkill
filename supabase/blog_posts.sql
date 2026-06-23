@@ -44,7 +44,7 @@ values
     'Fotoecke Rheine',
     'Passfotos',
     '#c20012',
-    '/assets/site/fotoecke/feature-studio-setup.mp4',
+    '/assets/placeholders/studio-feature.svg',
     1
   ),
   (
@@ -55,7 +55,7 @@ values
     null,
     'Bewerbung',
     '#252b4c',
-    '/assets/site/fotoecke/feature-print-counter.mp4',
+    '/assets/placeholders/print-feature.svg',
     2
   ),
   (
@@ -66,7 +66,7 @@ values
     null,
     'Beratung',
     '#6f7378',
-    '/assets/site/fotoecke/feature-selection-screen.mp4',
+    '/assets/placeholders/selection-feature.svg',
     3
   ),
   (
@@ -77,7 +77,7 @@ values
     null,
     'Portrait',
     '#7d1a4a',
-    '/assets/site/fotoecke/feature-albums-frames.mp4',
+    '/assets/placeholders/memory-feature.svg',
     4
   )
 on conflict (display_order)

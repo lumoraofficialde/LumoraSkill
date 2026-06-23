@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="220" viewBox="0 0 640 220" role="img" aria-labelledby="title desc">
+  <title id="title">Neutral brand mark placeholder</title>
+  <desc id="desc">A compact Lumora placeholder logo for generated website previews.</desc>
+  <rect width="640" height="220" rx="42" fill="#f7f4ef"/>
+  <rect x="42" y="42" width="136" height="136" rx="34" fill="#121212"/>
+  <path d="M77 110c0-32 22-54 54-54h12v28h-12c-16 0-26 10-26 26v12H77v-12Z" fill="#f1662a"/>
+  <path d="M143 164c-32 0-54-22-54-54V98h28v12c0 16 10 26 26 26h12v28h-12Z" fill="#ffffff"/>
+  <text x="214" y="124" fill="#121212" font-family="Outfit, Inter, Arial, sans-serif" font-size="58" font-weight="700">LUMORA</text>
+  <text x="218" y="158" fill="#76736d" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="600" letter-spacing="5">SITE SKILL</text>
+</svg>

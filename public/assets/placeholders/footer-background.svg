@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1100" viewBox="0 0 1800 1100" role="img" aria-labelledby="title desc">
+  <title id="title">Neutral footer background placeholder</title>
+  <desc id="desc">A single still image fallback for the brand footer background.</desc>
+  <rect width="1800" height="1100" fill="#16191c"/>
+  <rect x="0" y="0" width="820" height="1100" fill="#2b2f31"/>
+  <rect x="980" y="0" width="820" height="1100" fill="#d7d0c5"/>
+  <rect x="120" y="170" width="520" height="620" rx="42" fill="#f5efe4"/>
+  <rect x="1260" y="160" width="310" height="720" rx="155" fill="#111"/>
+  <rect x="1360" y="110" width="128" height="870" rx="64" fill="#2d3437"/>
+  <circle cx="380" cy="400" r="124" fill="#d96f40"/>
+  <rect x="260" y="620" width="420" height="34" rx="17" fill="#8ea49a"/>
+  <rect x="260" y="690" width="310" height="34" rx="17" fill="#111"/>
+</svg>

@@ -1,6 +1,6 @@
-# Fotoecke Rheine Section Library
+# LumoraSkill Section Library
 
-Dieses Projekt ist eine kopierbare React/Vite-Section-Library für die modernisierte Fotoecke-Rheine-Startseite.
+Dieses Projekt ist eine kopierbare React/Vite-Section-Library fuer spaetere LumoraSkill-Websites aus Kundenlinks.
 
 ## Idee
 
@@ -8,7 +8,8 @@ Dieses Projekt ist eine kopierbare React/Vite-Section-Library für die modernisi
 - `src/sections/registry.ts` ist der Katalog aller verfuegbaren Sections.
 - `src/templates/LandingPage.tsx` rendert eine Website aus einer Section-Reihenfolge.
 - `src/lib/content.ts` ist der erste Ort fuer Texte, Links, Preise und Bilder.
-- `assets/site/` enthaelt die aktuelle Bildwelt als lokale Referenz.
+- `public/assets/placeholders/` enthaelt kleine neutrale Fallback-Medien fuer die Preview.
+- `examples/` enthaelt kundenspezifische Referenz-Assets, die nicht zum Skill-Kern gehoeren.
 
 ## Design-Regel
 
@@ -25,14 +26,23 @@ Dieses Projekt ist eine kopierbare React/Vite-Section-Library für die modernisi
 - Die Section `haulFooter` wird immer auf die jeweilige Seite/Nische umbenannt: sichtbarer Markenname, Logo, Copyright, Linkspalten und Buttons dürfen keine Prompt-Platzhalter wie `HAUL!`, `Company`, `Join Today` oder Fake-Links enthalten.
 - `haulFooter` enthält nur tatsächliche Seitenlinks aus dem Projekt und der Nische, zum Beispiel Angebote, Preise, Kontakt, Öffnungszeiten, Impressum, Datenschutz oder AGB, wenn diese Seiten vorhanden sind. Die CTA-Buttons müssen zum jeweiligen Angebot passen, zum Beispiel Anrufen, Termin buchen, Preise ansehen oder Anfahrt öffnen.
 
+## Asset-Regel fuer den Skill
+
+- Der Skill-Kern bleibt kundneutral. Fotoecke-, MPU- oder andere Kundenmedien duerfen nicht hart in `src/lib/assets.ts` importiert werden.
+- `src/lib/assets.ts` ist ein generisches Asset-Manifest. Es zeigt auf kleine Placeholder unter `public/assets/placeholders/`.
+- Kundenspezifische Medien gehoeren in das erzeugte Kundenprojekt oder als Referenz nach `examples/<kunde>/`, nicht in den Kern.
+- Bei einer neuen Website aus einem Link muessen passende Assets pro Nische neu erzeugt, gescraped oder ausgewaehlt werden.
+- Placeholder sind nur fuer Preview, Tests und leere Templates gedacht. Fuer finale Kundenseiten werden sie ersetzt.
+
 ## Neue Website daraus machen
 
 1. Diesen Ordner kopieren und für das Kundenprojekt umbenennen.
 2. In `package.json` den Projektnamen anpassen.
 3. Texte, Links und Preise in `src/lib/content.ts` austauschen.
-4. Bilder in `assets/site/` ersetzen und bei Bedarf `src/lib/assets.ts` aktualisieren.
-5. Supabase-Werte in `.env` setzen, wenn die Blog-Section echte Daten aus `blog_posts` laden soll.
-6. Section-Reihenfolge in `src/templates/LandingPage.tsx` oder direkt beim Aufruf anpassen:
+4. Bilder/Videos fuer den Kunden neu erzeugen oder aus der Kundenquelle uebernehmen und im erzeugten Projekt eintragen.
+5. `src/lib/assets.ts` nur als Manifest aktualisieren; keine alten Kundenassets direkt in den Skill-Kern importieren.
+6. Supabase-Werte in `.env` setzen, wenn die Blog-Section echte Daten aus `blog_posts` laden soll.
+7. Section-Reihenfolge in `src/templates/LandingPage.tsx` oder direkt beim Aufruf anpassen:
 
 ```tsx
 <LandingPage sections={["woodnestHero", "about", "pricing", "features", "behindLensBlog", "cta", "haulFooter"]} />

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1000" viewBox="0 0 1200 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Portrait media placeholder</title>
+  <desc id="desc">A neutral portrait-focused placeholder for people, teams, and personal services.</desc>
+  <rect width="1200" height="1000" fill="#f5efe4"/>
+  <rect x="120" y="110" width="960" height="780" rx="64" fill="#dfe6e0"/>
+  <circle cx="610" cy="360" r="150" fill="#1c2328"/>
+  <path d="M308 844c56-218 164-326 324-326s268 108 324 326H308Z" fill="#d96f40"/>
+  <circle cx="536" cy="326" r="24" fill="#f5efe4"/>
+  <circle cx="684" cy="326" r="24" fill="#f5efe4"/>
+  <path d="M548 426c44 34 86 34 126 0" fill="none" stroke="#f5efe4" stroke-width="24" stroke-linecap="round"/>
+</svg>

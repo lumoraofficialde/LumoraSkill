@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1200" viewBox="0 0 1800 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Neutral hero media placeholder</title>
+  <desc id="desc">A calm editorial placeholder scene for generated customer websites.</desc>
+  <rect width="1800" height="1200" fill="#ebe7df"/>
+  <rect x="92" y="92" width="1616" height="1016" rx="80" fill="#fffaf1"/>
+  <rect x="174" y="176" width="760" height="850" rx="52" fill="#1d2428"/>
+  <rect x="1008" y="176" width="618" height="370" rx="48" fill="#d96f40"/>
+  <rect x="1008" y="604" width="410" height="422" rx="48" fill="#8ea49a"/>
+  <circle cx="1288" cy="360" r="104" fill="#f6d58b"/>
+  <path d="M250 850c152-282 274-326 430-136 116 142 168 186 254 86v226H174V892c30 5 54-6 76-42Z" fill="#f6d58b"/>
+  <path d="M1074 874c90-142 172-184 274-74 58 62 96 82 152 30v196h-492V924c24 3 44-11 66-50Z" fill="#1d2428"/>
+</svg>

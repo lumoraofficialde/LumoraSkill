@@ -69,7 +69,7 @@ export const heroContent = {
 
 export const woodNestHeroContent = {
   id: "woodnest-hero",
-  poster: siteAssets.woodNestHeroFotoeckeImage,
+  poster: siteAssets.woodNestHeroImage,
   nav: [
     { label: "Passfotos", href: "/passfotos/" },
     { label: "Bewerbung", href: "/bewerbungsfotos/" },
@@ -417,7 +417,7 @@ export const footerContent = {
 export const haulFooterContent = {
   brand: brandContent.name,
   logo: brandContent.logo,
-  backgroundImage: siteAssets.woodNestHeroFotoeckeImage,
+  backgroundImage: siteAssets.woodNestHeroImage,
   columns: [
     {
       title: "Angebote",

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1000" viewBox="0 0 1400 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Finished work feature placeholder</title>
+  <desc id="desc">A neutral finished-work placeholder for galleries, albums, and proof of outcome sections.</desc>
+  <rect width="1400" height="1000" fill="#f6f1e8"/>
+  <rect x="150" y="150" width="360" height="520" rx="34" fill="#1d2428"/>
+  <rect x="545" y="240" width="330" height="450" rx="34" fill="#d96f40"/>
+  <rect x="910" y="180" width="340" height="560" rx="34" fill="#8ea49a"/>
+  <circle cx="330" cy="390" r="110" fill="#f6d58b"/>
+  <path d="M606 596c70-126 128-150 202-54 42 54 70 68 98 34v114H545v-70c24 4 44-4 61-24Z" fill="#11181c"/>
+  <rect x="230" y="755" width="900" height="44" rx="22" fill="#1d2428"/>
+</svg>
