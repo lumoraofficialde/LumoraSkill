@@ -34,15 +34,35 @@ Dieses Projekt ist eine kopierbare React/Vite-Section-Library fuer spaetere Lumo
 - Bei einer neuen Website aus einem Link muessen passende Assets pro Nische neu erzeugt, gescraped oder ausgewaehlt werden.
 - Placeholder sind nur fuer Preview, Tests und leere Templates gedacht. Fuer finale Kundenseiten werden sie ersetzt.
 
+## Taste-Integration
+
+- `LumoraSkill` bleibt der Builder. Taste-Regeln laufen als Design-Qualitaetsschicht davor und danach.
+- Standardmodus ist `practical`: klare lokale Kundenwebsite, echte Medien, wenig Motion.
+- `premium` nutzt bei Bedarf Section-Previews und staerkere Art-Direction.
+- `cinematic` ist nur fuer ausdruecklich kreative oder Awwwards-artige Projekte gedacht und darf nicht automatisch GSAP erzwingen.
+- Die komprimierten Regeln liegen in `references/design-quality.md` und `references/preview-workflow.md`.
+
+## Neue Sections
+
+- Bestehende Sections werden immer zuerst angepasst.
+- Neue Sections entstehen nur bei echtem Layout- oder Inhalts-Gap.
+- Die Core-Library ist geschuetzt: Automationen und Kundenprojekte duerfen keine Sections automatisch in `src/sections/registry.ts` eintragen.
+- Kundenspezifische Sonder-Sections bleiben standardmaessig `project-local` im erzeugten Kundenprojekt.
+- Wiederverwendbare Sonder-Sections koennen als Candidate dokumentiert werden, werden aber nur nach manueller Review in die Core-Library promoted.
+- Jede neue Section muss dem Contract in `references/section-creation.md` folgen.
+- Taste ist dabei Qualitaetsfilter und Art-Direction, nicht die technische Basis fuer fremde Layout-Systeme.
+
 ## Neue Website daraus machen
 
 1. Diesen Ordner kopieren und für das Kundenprojekt umbenennen.
 2. In `package.json` den Projektnamen anpassen.
-3. Texte, Links und Preise in `src/lib/content.ts` austauschen.
-4. Bilder/Videos fuer den Kunden neu erzeugen oder aus der Kundenquelle uebernehmen und im erzeugten Projekt eintragen.
-5. `src/lib/assets.ts` nur als Manifest aktualisieren; keine alten Kundenassets direkt in den Skill-Kern importieren.
-6. Supabase-Werte in `.env` setzen, wenn die Blog-Section echte Daten aus `blog_posts` laden soll.
-7. Section-Reihenfolge in `src/templates/LandingPage.tsx` oder direkt beim Aufruf anpassen:
+3. Design Read formulieren und Taste-Modus `practical`, `premium` oder `cinematic` waehlen.
+4. Bestehende Sections zuerst pruefen; neue Sections nur projektlokal nach `references/section-creation.md` ergaenzen. Die Core-Registry nicht automatisch aendern.
+5. Texte, Links und Preise in `src/lib/content.ts` austauschen.
+6. Bilder/Videos fuer den Kunden neu erzeugen oder aus der Kundenquelle uebernehmen und im erzeugten Projekt eintragen.
+7. `src/lib/assets.ts` nur als Manifest aktualisieren; keine alten Kundenassets direkt in den Skill-Kern importieren.
+8. Supabase-Werte in `.env` setzen, wenn die Blog-Section echte Daten aus `blog_posts` laden soll.
+9. Section-Reihenfolge in `src/templates/LandingPage.tsx` oder direkt beim Aufruf anpassen:
 
 ```tsx
 <LandingPage sections={["woodnestHero", "about", "pricing", "features", "behindLensBlog", "cta", "haulFooter"]} />
